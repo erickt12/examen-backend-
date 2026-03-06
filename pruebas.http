@@ -1,0 +1,129 @@
+### 1. Laptop Gamer
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "ASUS ROG Strix G16",
+    "descripcion": "Intel Core i7, RTX 4060, 16GB RAM. Pantalla 165Hz.",
+    "precio": 1450,
+    "stock": 5,
+    "categoria": "Laptops",
+    "imagen": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=500"
+}
+
+### 2. iPhone 15 Pro
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "iPhone 15 Pro Max",
+    "descripcion": "Titanio natural, 256GB. Cámara Pro de 48MP.",
+    "precio": 1200,
+    "stock": 10,
+    "categoria": "Celulares",
+    "imagen": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=500"
+}
+
+### 3. Auriculares Sony
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "Sony WH-1000XM5",
+    "descripcion": "Cancelación de ruido líder, 30h de batería.",
+    "precio": 380,
+    "stock": 15,
+    "categoria": "Auriculares",
+    "imagen": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=500"
+}
+
+### 4. Monitor Curvo
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "Samsung Odyssey G7",
+    "descripcion": "27 pulgadas, 240Hz, 1ms respuesta. QLED.",
+    "precio": 650,
+    "stock": 7,
+    "categoria": "Gaming",
+    "imagen": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=500"
+}
+
+### 5. Teclado Mecánico
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "Logitech G Pro X",
+    "descripcion": "Switches intercambiables, diseño TKL compacto.",
+    "precio": 130,
+    "stock": 25,
+    "categoria": "Gaming",
+    "imagen": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=500"
+}
+
+### 6. MacBook Pro
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "MacBook Pro M3",
+    "descripcion": "Chip M3 Pro, 18GB RAM, 512GB SSD. Color Negro Espacial.",
+    "precio": 2100,
+    "stock": 3,
+    "categoria": "Laptops",
+    "imagen": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=500"
+}
+
+### 7. Consola PS5
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "PlayStation 5 Slim",
+    "descripcion": "Edición con lector de disco, 1TB SSD.",
+    "precio": 500,
+    "stock": 10,
+    "categoria": "Gaming",
+    "imagen": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?q=80&w=500"
+}
+
+### 8. Mouse Inalámbrico
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "Logitech MX Master 3S",
+    "descripcion": "Sensor 8K DPI, silencioso, para productividad.",
+    "precio": 100,
+    "stock": 40,
+    "categoria": "Periféricos",
+    "imagen": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?q=80&w=500"
+}
+
+### 9. iPad Air
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "iPad Air M2",
+    "descripcion": "Pantalla Liquid Retina 11 pulgadas, 128GB.",
+    "precio": 600,
+    "stock": 12,
+    "categoria": "Tablets",
+    "imagen": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=500"
+}
+
+### 10. Smartwatch Ultra
+POST http://localhost:4000/api/productos
+Content-Type: application/json
+
+{
+    "nombre": "Apple Watch Ultra 2",
+    "descripcion": "Caja de titanio, GPS de doble frecuencia, 36h batería.",
+    "precio": 800,
+    "stock": 6,
+    "categoria": "Wearables",
+    "imagen": "https://images.unsplash.com/photo-1544117518-30df57809ca7?q=80&w=500"
+}
